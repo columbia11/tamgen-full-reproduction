@@ -1,0 +1,4 @@
+CCCO
+CCCN
+Nc1ccccc1
+CC(=O)NC

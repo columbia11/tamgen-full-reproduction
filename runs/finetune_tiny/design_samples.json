@@ -1,0 +1,15 @@
+{
+  "mode": "design",
+  "raw_count": 1,
+  "valid_count": 0,
+  "unique_count": 0,
+  "valid_ratio": 0.0,
+  "unique_ratio": 0.0,
+  "smiles": [],
+  "invalid_samples": [
+    {
+      "smiles": "Ncc<unk>c",
+      "reason": "contains_unk"
+    }
+  ]
+}
